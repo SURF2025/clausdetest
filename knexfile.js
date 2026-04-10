@@ -14,4 +14,18 @@ module.exports = {
       directory: path.resolve(__dirname, 'seeds')
     }
   }
+  ,
+  test: {
+    client: 'sqlite3',
+    connection: {
+      filename: path.resolve(__dirname, 'db', 'test.sqlite3')
+    },
+    useNullAsDefault: true,
+    migrations: {
+      directory: path.resolve(__dirname, 'migrations')
+    },
+    seeds: {
+      directory: path.resolve(__dirname, 'seeds')
+    }
+  }
 };
