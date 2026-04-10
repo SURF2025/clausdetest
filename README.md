@@ -10,6 +10,13 @@ npm start
 
 Default server: `http://localhost:3000`
 
+## Web UI
+
+A frontend UI is available at `http://localhost:3000` with:
+- Tabbed interface for Users, Tasks, and Products
+- Create, Read, Update, Delete operations
+- Form validation and toast notifications
+
 Users endpoints (examples):
 
 - Get all:
